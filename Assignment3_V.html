@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Word Corrector</title>
+
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    margin-top:100px;
+}
+
+input{
+    padding:10px;
+    width:250px;
+    margin:10px;
+    font-size:16px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+}
+
+#output{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Sentence Word Corrector</h2>
+
+<input type="text" id="sentence" placeholder="Enter a sentence"><br>
+
+<input type="text" id="wrong" placeholder="Enter wrong word"><br>
+
+<input type="text" id="correct" placeholder="Enter correct word"><br>
+
+<button onclick="correctfn()">Correct Sentence</button>
+
+<p id="output"></p>
+
+<script>
+
+function correctfn(){
+
+let str = document.getElementById("sentence").value;
+let wrong = document.getElementById("wrong").value;
+let correct = document.getElementById("correct").value;
+
+let result = str.replace(wrong, correct);
+
+document.getElementById("output").innerText = result;
+
+}
+
+</script>
+
+</body>
+</html>

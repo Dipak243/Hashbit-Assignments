@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reverse Sentence</title>
+</head>
+<body>
+
+<h2>Reverse Sentence</h2>
+
+<input type="text" id="userInput" placeholder="Enter a sentence">
+<button onclick="reverseSentence()">Reverse</button>
+
+<p id="output"></p>
+
+<script>
+function reverseSentence() {
+    let str = document.getElementById("userInput").value;
+    let result = str.split(" ").reverse().join(" ");
+    document.getElementById("output").innerText = result;
+}
+</script>
+
+</body>
+</html>

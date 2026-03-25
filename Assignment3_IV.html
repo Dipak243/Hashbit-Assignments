@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Vowel and Consonant Counter</title>
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    margin-top:100px;
+}
+
+input{
+    padding:10px;
+    width:300px;
+    font-size:16px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+    margin-top:10px;
+}
+
+p{
+    font-size:18px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Count Vowels and Consonants</h2>
+
+<input type="text" id="textInput" placeholder="Enter at least 20 characters">
+<br><br>
+
+<button onclick="countLetters()">Count</button>
+
+<p id="vowels"></p>
+<p id="consonants"></p>
+
+<script>
+
+function countLetters(){
+
+let str = document.getElementById("textInput").value.toLowerCase();
+
+if(str.length < 20){
+    alert("Please enter at least 20 characters");
+    return;
+}
+
+let vowels = 0;
+let consonants = 0;
+
+for(let i=0; i<str.length; i++){
+
+    let ch = str[i];
+
+    if("aeiou".includes(ch)){
+        vowels++;
+    }
+    else if(ch >= 'a' && ch <= 'z'){
+        consonants++;
+    }
+}
+
+document.getElementById("vowels").innerText = "Vowels: " + vowels;
+document.getElementById("consonants").innerText = "Consonants: " + consonants;
+
+}
+
+</script>
+
+</body>
+</html>

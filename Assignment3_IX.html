@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Word Counter</h3>
+
+<textarea id="para" rows="5" cols="40" placeholder="Enter paragraph"></textarea>
+<br><br>
+
+<button onclick="countWords()">Count Words</button>
+
+<p id="result"></p>
+
+<script>
+
+function countWords(){
+
+let text = document.getElementById("para").value;
+
+let words = text.trim().split(/\s+/);
+
+document.getElementById("result").innerText = "Word Count: " + words.length;
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>String Converter</title>
+<style>
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 100px;
+}
+
+input{
+    padding:10px;
+    font-size:16px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+    margin-left:10px;
+}
+
+#output{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Convert INDIA → INDONESIA</h2>
+
+<input type="text" id="userInput" placeholder="Enter INDIA">
+<button onclick="convert()">Convert</button>
+
+<p id="output"></p>
+
+<script>
+
+function convert(){
+
+    let str = document.getElementById("userInput").value;
+
+    let arr = str.split("");
+
+    arr.splice(3,0,"o","n","e","s");
+
+    let result = arr.join("");
+
+    document.getElementById("output").innerText = result;
+}
+
+</script>
+
+</body>
+</html>
